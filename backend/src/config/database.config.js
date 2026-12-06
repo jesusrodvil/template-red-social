@@ -4,6 +4,8 @@ const databaseConfig = {
   user: process.env.DB_USER,
   password: process.env.DB_PASSWORD,
   database: process.env.DB_NAME,
+  connectionTimeoutMillis: 5000,
+  query_timeout: 10000,
 }
 
 export default databaseConfig

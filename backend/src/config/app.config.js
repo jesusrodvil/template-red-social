@@ -1,6 +1,10 @@
 const appConfig = {
   apiPrefix: '/api',
   bodyLimit: '100kb',
+  session: {
+    cookieName: 'sid',
+    maxAgeDays: 30,
+  },
   limits: {
     postText: 280,
     commentText: 280,
